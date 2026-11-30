@@ -48,7 +48,7 @@ Datos útiles ya comprobados:
 ## Semana 1 (23 nov – 6 dic, ajustada): terminar limpieza básica
 - [x] S1 (1,5 h) Reestructurar el repo y crear README base. **Hecho el 28 nov.**
 - [x] S2 (2 h) Conservar `id_` (renombrada a `id`), corregir `subscribed`, crear `contact_month` y `contact_year`, Run All. **Hecho el 28 nov.**
-- [ ] S3 (2 h) `pdays`: crear `previously_contacted` a partir de `previous` > 0 y sustituir 999 por nulo. Revisar valores únicos y rangos (`duration`, `contacted_campaign`, `age`, `default`, `num_employees`) y documentar las decisiones. Resultado esperado: (43000, 24).
+- [x] S3 (2 h) `pdays`: crear `previously_contacted` a partir de `previous` > 0 y sustituir 999 por nulo. Revisar valores únicos y rangos (`duration`, `contacted_campaign`, `age`, `default`, `num_employees`) y documentar las decisiones. Resultado esperado: (43000, 24).
 - [ ] S4 (1,5 h) Notebook 1 (`01_limpieza_bank.ipynb`) limpio y con markdown explicativo. Commit.
 
 ## Semana 2 (30 nov–6 dic → hasta ~10 dic): Excel, unión y nulos
