@@ -49,10 +49,10 @@ Datos útiles ya comprobados:
 - [x] S1 (1,5 h) Reestructurar el repo y crear README base. **Hecho el 28 nov.**
 - [x] S2 (2 h) Conservar `id_` (renombrada a `id`), corregir `subscribed`, crear `contact_month` y `contact_year`, Run All. **Hecho el 28 nov.**
 - [x] S3 (2 h) `pdays`: crear `previously_contacted` a partir de `previous` > 0 y sustituir 999 por nulo. Revisar valores únicos y rangos (`duration`, `contacted_campaign`, `age`, `default`, `num_employees`) y documentar las decisiones. Resultado esperado: (43000, 24).
-- [ ] S4 (1,5 h) Notebook 1 (`01_limpieza_bank.ipynb`) limpio y con markdown explicativo. Commit.
+- [x] S4 (1,5 h) Notebook 1 (`01_limpieza_bank.ipynb`) limpio y con markdown explicativo. Commit.
 
 ## Semana 2 (30 nov–6 dic → hasta ~10 dic): Excel, unión y nulos
-- [ ] S5 (2 h) Leer las 3 hojas con un bucle/comprensión de listas, añadir columna con el año de la hoja y concatenar (43.170 filas). Eliminar `Unnamed: 0` y limpiar tipos y nombres (`income`, `kidhome`, `teenhome`, `dt_customer`, `num_web_visits_month`, `ID` → `id`) en `customers_df`. Notebook 2.
+- [x] S5 (2 h) Leer las 3 hojas con un bucle/comprensión de listas, añadir columna con el año de la hoja y concatenar (43.170 filas). Eliminar `Unnamed: 0` y limpiar tipos y nombres (`income`, `kidhome`, `teenhome`, `dt_customer`, `num_web_visits_month`, `ID` → `id`) en `customers_df`.
 - [ ] S6 (2 h) Merge por `id`: elegir `how` (recomendado `left` desde el banco) y justificar qué pasa con los 170 clientes sin match. Validar nº de filas tras el merge.
 - [ ] S7 (2 h) Estrategia de nulos, columna por columna y justificada:
   - `euribor_3m` y `cons_price_idx`: los indicadores macro se repiten por periodo, así que se pueden rellenar con la combinación de `emp_var_rate`, `cons_conf_idx` y `num_employees` (`groupby` + `transform`).
