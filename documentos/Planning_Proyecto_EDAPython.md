@@ -58,7 +58,7 @@ Pendiente de los requisitos del Word: guardar datos procesados, análisis descri
 - [x] S5 (2 h) Leer las 3 hojas con comprensión de listas, añadir `sheet_year` y concatenar (43.170 filas). Eliminar `Unnamed: 0` y limpiar tipos y nombres en `customers_df`.
 - [x] S6 (2 h) Merge por `id` (`how='left'`, `validate='one_to_one'`), justificar los 170 clientes sin match, validar filas y nulos, crear `customer_tenure_days`.
 - [x] S7 (2,5 h) Nulos columna por columna: comprobar si son aleatorios (`tasa_por_nulo`), categoría `unknown` para las categóricas, relleno por periodo de los indicadores económicos (`groupby` + `transform`), dejar nulos justificados en `age`, `date` y `pdays`. Tabla de decisiones y resumen de la Parte 4.
-- [ ] S8 (1 h) Guardar `clean_df` en `datos/procesados/bank_customers_clean.csv`. Comprobar que se lee bien (al leer el CSV, convertir `date` y `dt_customer` con `parse_dates`). Restart + Run All y commit.
+- [x] S8 (1 h) Guardar `clean_df` en `datos/procesados/bank_customers_clean.csv`. Comprobar que se lee bien (al leer el CSV, convertir `date` y `dt_customer` con `parse_dates`). Restart + Run All y commit.
 
 ## Bloque 3: análisis descriptivo (notebook `02_analisis_descriptivo.ipynb`, que lee el procesado)
 - [ ] S9 (2 h) Estadísticos (media, mediana, desviación, cuartiles) y frecuencias con `describe()` y `value_counts()`. Outliers (IQR) en `duration`, `contacted_campaign` e `income`: detectarlos y comentarlos.
