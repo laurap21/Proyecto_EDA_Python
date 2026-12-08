@@ -53,8 +53,8 @@ Datos útiles ya comprobados:
 
 ## Semana 2 (30 nov–6 dic → hasta ~10 dic): Excel, unión y nulos
 - [x] S5 (2 h) Leer las 3 hojas con un bucle/comprensión de listas, añadir columna con el año de la hoja y concatenar (43.170 filas). Eliminar `Unnamed: 0` y limpiar tipos y nombres (`income`, `kidhome`, `teenhome`, `dt_customer`, `num_web_visits_month`, `ID` → `id`) en `customers_df`.
-- [ ] S6 (2 h) Merge por `id`: elegir `how` (recomendado `left` desde el banco) y justificar qué pasa con los 170 clientes sin match. Validar nº de filas tras el merge.
-- [ ] S7 (2 h) Estrategia de nulos, columna por columna y justificada:
+- [x] S6 (2 h) Merge por `id`: elegir `how` (recomendado `left` desde el banco) y justificar qué pasa con los 170 clientes sin match. Validar nº de filas tras el merge.
+- [x] S7 (2 h) Estrategia de nulos, columna por columna y justificada:
   - `euribor_3m` y `cons_price_idx`: los indicadores macro se repiten por periodo, así que se pueden rellenar con la combinación de `emp_var_rate`, `cons_conf_idx` y `num_employees` (`groupby` + `transform`).
   - `age`: mediana por `job`/`education` o dejar nulo y documentar.
   - `default`: valorar categoría "unknown" o descartar la columna.
