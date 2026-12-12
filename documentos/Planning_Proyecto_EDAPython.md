@@ -61,7 +61,7 @@ Pendiente de los requisitos del Word: guardar datos procesados, análisis descri
 - [x] S8 (1 h) Guardar `clean_df` en `datos/procesados/bank_customers_clean.csv`. Comprobar que se lee bien (al leer el CSV, convertir `date` y `dt_customer` con `parse_dates`). Restart + Run All y commit.
 
 ## Bloque 3: análisis descriptivo (notebook `02_analisis_descriptivo.ipynb`, que lee el procesado)
-- [ ] S9 (2 h) Estadísticos (media, mediana, desviación, cuartiles) y frecuencias con `describe()` y `value_counts()`. Outliers (IQR) en `duration`, `contacted_campaign` e `income`: detectarlos y comentarlos.
+- [x] S9 (2 h) Estadísticos (media, mediana, desviación, cuartiles) y frecuencias con `describe()` y `value_counts()`. Outliers (IQR) en `duration`, `contacted_campaign` e `income`: detectarlos y comentarlos.
 - [ ] S10 (2 h) Tasa de suscripción por `job`, `education`, `marital`, `default`, `contact` y `poutcome` (`groupby` + `agg`, `pivot_table`), siempre con tamaño del grupo y comparada con el 11,3 %. Momento económico por `num_employees`/`euribor_3m` en lugar de mes y año.
 - [ ] S11 (2 h) Correlaciones (numéricas y con `subscribed` codificada 0/1), relación de `duration` con la suscripción (solo se conoce tras la llamada: describirla, no presentarla como palanca) y efecto de los indicadores económicos.
 - [ ] S12 (1,5 h) Variables del Excel: `income`, `kidhome`, `teenhome` y `num_web_visits_month` frente a suscripción; columnas nuevas (tramos de edad con tramo `unknown`, tramos de ingresos, antigüedad). Anotar 5–8 hallazgos clave con cifras.
