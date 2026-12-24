@@ -67,7 +67,7 @@ Pendiente de los requisitos del Word: guardar datos procesados, análisis descri
 - [x] S12 (1,5 h) Variables del Excel: `income`, `kidhome`, `teenhome` y `num_web_visits_month` frente a suscripción; columnas nuevas (tramos de edad con tramo `unknown`, tramos de ingresos, antigüedad). Anotar 5–8 hallazgos clave con cifras.
 
 ## Bloque 4: visualización, informe y README
-- [ ] S13 (2 h) 5–6 gráficos con matplotlib/seaborn: distribución de edad, suscripción por categoría, suscripción por periodo económico, mapa de calor de correlaciones, boxplots de `duration` e `income`. Títulos, ejes y colores consistentes.
+- [X] S13 (2 h) 5–6 gráficos con matplotlib/seaborn: distribución de edad, suscripción por categoría, suscripción por periodo económico, mapa de calor de correlaciones, boxplots de `duration` e `income`. Títulos, ejes y colores consistentes.
 - [ ] S14 (2 h) Revisar gráficos (cada uno responde a una pregunta) y refactorizar: funciones reutilizables (por ejemplo `tasa_suscripcion(df, columna)`), sin celdas repetidas, `requirements.txt`.
 - [ ] S15 (2,5 h) Informe: objetivo, datos, limpieza (decisiones y por qué), hallazgos con cifras, conclusiones, recomendaciones y limitaciones (`date` no fiable, `default` casi sin impagos, `age` con 11,9 % de nulos, asociación no es causa).
 - [ ] S16 (2 h) README.md completo: propósito, estructura, cómo ejecutarlo, pasos seguidos, hallazgos con gráficos clave y enlace al informe.
