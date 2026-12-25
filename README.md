@@ -20,7 +20,7 @@ Proyecto_EDA_Python/
 │   ├── 01_limpieza_bank.ipynb
 │   ├── 02_analisis_descriptivo.ipynb
 │   └── 03_factores_suscripcion.ipynb
-└── README.txt
+└── README.md
 ``` 
 ## Herramientas empleadas
 1. **Python**: versión 3.14.
