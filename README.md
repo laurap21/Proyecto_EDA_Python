@@ -14,7 +14,7 @@ Proyecto_EDA_Python/
 ├── datos/
 │   ├── originales/                  # Archivos en bruto
 │   └── procesados/                  # Datos limpios
-├── documentos/                      # Enunciado, planning e informe
+├── documentos/                      # Enunciado e informe
 ├── imagenes/                        # Gráficos
 ├── notebooks/
 │   ├── 01_limpieza_bank.ipynb
